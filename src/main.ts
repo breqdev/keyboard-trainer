@@ -137,7 +137,7 @@ async function doChallenge(char: string): Promise<boolean> {
 
   let failed = false;
 
-  return new Promise<boolean>((resolve, reject) => {
+  return new Promise<boolean>((resolve, _reject) => {
     const handler = (e: KeyboardEvent) => {
       if (["Shift", "Control", "Alt", "Meta"].includes(e.key)) {
         return;
@@ -169,7 +169,7 @@ async function doChallenge(char: string): Promise<boolean> {
 
 async function main() {
   while (true) {
-    const challenge = CHALLENGES[selector.value as keyof CHALLENGES];
+    const challenge = CHALLENGES[selector.value as keyof typeof CHALLENGES];
 
     const key = challenge[Math.floor(Math.random() * challenge.length)];
 
