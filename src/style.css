@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  text-align: center;
+}
+
+.settings {
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+  width: max-content;
+  background-color: lightgray;
+  padding: 4px;
+  border-radius: 4px;
+  align-items: center;
+}
+
+#prompt,
+#input {
+  border: 2px solid black;
+  padding: 1px 2px;
+  font-size: 3rem;
+  white-space: pre;
+}
+
+#input.correct {
+  border-color: green;
+  color: green;
+}
+
+#input.incorrect {
+  border-color: red;
+  color: red;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex-grow: 1;
+}
+
+details {
+  max-width: 600px;
+  margin: 1em auto;
+  border: 1px solid lightgray;
+  border-radius: 4px;
+  padding: 4px;
+}

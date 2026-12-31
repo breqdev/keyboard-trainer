@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Keyboard Trainer</title>
+  </head>
+  <body>
+    <h1>Keyboard Trainer</h1>
+    <div class="settings">
+      <span>Mode:</span>
+      <select id="selector">
+        <option value="top">Top Row</option>
+        <option value="middle">Middle Row</option>
+        <option value="bottom">Bottom Row</option>
+        <option value="number" selected>Number Row</option>
+        <option value="pinky">Right Pinky Symbols</option>
+        <option value="cursor">Cursor Keys</option>
+      </select>
+    </div>
+    <div class="game">
+      <kbd id="prompt"></kbd>
+      <kbd id="input"></kbd>
+    </div>
+    <details>
+      <summary>About</summary>
+
+      <p>
+        Practice typing less commonly used keyboard characters. Type the
+        character that appears in the box. If you guess incorrectly, you will
+        need to type it correctly twice in a row to continue.
+      </p>
+
+      <p>
+        I use this to practice symbols on a blank keycaps board, since at the
+        time of writing, I still have a tendency to hunt-and-peck for symbols
+        and keyboard shortcuts instead of touch-typing them.
+      </p>
+
+      <p>Made with &lt;3 by <a href="https://breq.dev/">breq</a>.</p>
+    </details>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
